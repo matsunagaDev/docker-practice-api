@@ -1,0 +1,18 @@
+# 環境変数（認証情報を含む）
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# ログ
+*.log
+
+# エディタ・IDE（api/ 内の .gitignore と重複するが、ルート用に記載）
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
